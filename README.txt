@@ -42,6 +42,10 @@ Used prompt engineering to guide AI fixes:
 - Constraints: Listed rules (no new libraries, keep file names)
 - Critique → Refine: Asked AI to review and improve its own solution
 
+AI MODULES USED- 
+1- GEMINI- 2.5 PRO
+2- CO-PILOT- QUICK RESPONSE
+
 ## Acceptance Checklist
 - [x] Menu works on 360px screen, toggles via click and keyboard
 - [x] Focus styles visible and accessible
@@ -50,8 +54,9 @@ Used prompt engineering to guide AI fixes:
 - [x] Changes limited to provided files
 
 ## Submission Format
-Zip file name: `AI_CSE-2025_Tanvi.zip`
+Zip file name: `AI_IIOT_Tanvi_Saksham.zip`
 
 Venue: BMIET Auditorium & Labs, Sonepat  
 Queries: events@bmiet.in
+
 
